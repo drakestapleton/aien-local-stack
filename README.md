@@ -1,4 +1,4 @@
-> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to the **omega-mv** monorepo ([Interplane](https://interplane.io/drakestapleton/omega-mv) | [GitHub](https://github.com/drakestapleton/omega-mv)).
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to the **omega-mv** monorepo ([GitHub](https://github.com/drakestapleton/omega-mv)).
 
 # aien-local-stack
 
